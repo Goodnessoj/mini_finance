@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+terraform.tfvars
+.terraform.lock.hcl
+
+# SSH Keys
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#env
+.venv/
+.vscode/

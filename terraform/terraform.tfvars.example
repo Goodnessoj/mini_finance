@@ -1,0 +1,6 @@
+resource_group_name = "rg-mini-finance"
+location            = "South Africa North"
+admin_username      = "azureuser"
+vm_name             = "vm-mini-finance"
+ssh_public_key      = "~/.ssh/id_rsa_mini_finance.pub"
+vm_size             = "Standard_B2ats_v2"

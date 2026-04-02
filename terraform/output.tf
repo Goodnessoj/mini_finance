@@ -1,0 +1,4 @@
+# Expose the virtual machine public IP for access and automation.
+output "public_ip" {
+  value = azurerm_linux_virtual_machine.main.public_ip_address
+}
